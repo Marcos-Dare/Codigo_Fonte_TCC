@@ -1,0 +1,33 @@
+# Ambiente Virtual
+venv/
+ENV/
+env/
+
+.env 
+
+# Dados Persistentes e Banco
+data/finance_sentiment.db
+data/logs/
+data/raw/
+data/processed/
+data/labeled/
+data/models/
+data/cache/
+
+# Variáveis de Ambiente (NUNCA subir senhas ou tokens)
+.env
+
+# Cache do Python e Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
