@@ -1,0 +1,70 @@
+{
+  "2021-09-01|CRISE_ENERGETICA": {
+    "polaridade": -0.831672,
+    "label": "NEGATIVO"
+  },
+  "2021-09-20|GLOBAL_FINANCEIRO": {
+    "polaridade": -0.686061,
+    "label": "NEGATIVO"
+  },
+  "2021-10-21|FISCAL": {
+    "polaridade": -0.523036,
+    "label": "NEGATIVO"
+  },
+  "2022-02-24|GEOPOLITICO": {
+    "polaridade": -0.74036,
+    "label": "NEGATIVO"
+  },
+  "2022-03-08|COMMODITIES": {
+    "polaridade": -0.414375,
+    "label": "NEGATIVO"
+  },
+  "2022-05-04|GLOBAL_FINANCEIRO": {
+    "polaridade": -0.395209,
+    "label": "NEGATIVO"
+  },
+  "2022-07-01|FISCAL": {
+    "polaridade": -0.306931,
+    "label": "NEGATIVO"
+  },
+  "2022-10-02|ELEITORAL": {
+    "polaridade": 0.528375,
+    "label": "POSITIVO"
+  },
+  "2022-10-30|ELEITORAL": {
+    "polaridade": 0.383082,
+    "label": "POSITIVO"
+  },
+  "2022-12-20|FISCAL": {
+    "polaridade": -0.023125,
+    "label": "NEGATIVO"
+  },
+  "2023-01-08|CRISE_INSTITUCIONAL": {
+    "polaridade": -0.62676,
+    "label": "NEGATIVO"
+  },
+  "2023-03-10|GLOBAL_FINANCEIRO": {
+    "polaridade": -0.56609,
+    "label": "NEGATIVO"
+  },
+  "2023-05-15|FISCAL": {
+    "polaridade": -0.083213,
+    "label": "NEGATIVO"
+  },
+  "2023-08-02|MONETARIO": {
+    "polaridade": 0.783377,
+    "label": "POSITIVO"
+  },
+  "2023-10-07|GEOPOLITICO": {
+    "polaridade": -0.376413,
+    "label": "NEGATIVO"
+  },
+  "2024-01-12|GEOPOLITICO": {
+    "polaridade": -0.563069,
+    "label": "NEGATIVO"
+  },
+  "2024-06-20|FISCAL": {
+    "polaridade": -0.668629,
+    "label": "NEGATIVO"
+  }
+}

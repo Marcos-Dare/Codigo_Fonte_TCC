@@ -1,19 +1,16 @@
-# Sistema de Análise de Sentimento Financeiro e Impacto de Notícias na B3
+# Previsão de Ativos da B3 com LSTM Híbrida e Variáveis Exógenas
 
-Sistema projetado para investigar empiricamente a relação entre o sentimento de notícias financeiras brasileiras e o comportamento subsequente de ações da B3.
+Repositório com código-fonte e dados do estudo:
+**"Modelagem Preditiva Híbrida para Ativos Financeiros na B3: Da Filtragem por Atenção de Mercado à Integração de Mudanças Políticas e Marcos Globais"**
 
-## Fase 1: Arquitetura e Banco de Dados
+## 📋 Descrição
 
-Esta fase estabelece a fundação do projeto: estrutura de diretórios, configurações, logs e o modelo de banco de dados relacional (SQLite para desenvolvimento, migrável para PostgreSQL).
+Este repositório reproduz os experimentos de um estudo quasi-experimental que investiga o impacto da integração de variáveis exógenas (eventos políticos e marcos globais com polaridade quantificada por DistilBERT) na robustez preditiva de redes LSTM para previsão de ativos da B3 em regimes de volatilidade.
 
-### Requisitos
-- Python 3.10+
-- pip
+### Principais achados
 
-### Instalação e Execução
+- Na média global de 3 anos (set/2021 - ago/2024), o benchmark ARIMA supera as redes neurais.
+- Nas janelas turbulentas, a arquitetura híbrida M1v2 reduz o erro de previsão em **32% para PETR4** e **18% para BBDC4**.
+- O ganho é **condicional ao ativo**: ITUB4, VALE3 e BBSE3 não se beneficiam, sugerindo que o catálogo não captura adequadamente os fatores setoriais desses ativos.
 
-1. Crie um ambiente virtual e ative-o:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # Linux/Mac
-   venv\Scripts\activate     # Windows
+## 🏗️ Estrutura

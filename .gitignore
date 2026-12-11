@@ -1,33 +1,77 @@
-# Ambiente Virtual
-venv/
-ENV/
-env/
-
-.env 
-
-# Dados Persistentes e Banco
-data/finance_sentiment.db
-data/logs/
-data/raw/
-data/processed/
-data/labeled/
-data/models/
-data/cache/
-
-# Variáveis de Ambiente (NUNCA subir senhas ou tokens)
-.env
-
-# Cache do Python e Pytest
+# ========================================
+# Python
+# ========================================
 __pycache__/
 *.py[cod]
 *$py.class
-.pytest_cache/
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
 
-# Arquivos de sistema
-.DS_Store
-Thumbs.db
+# ========================================
+# Ambientes virtuais
+# ========================================
+.venv/
+venv/
+env/
+ENV/
+.python-version
 
-# IDEs
+# ========================================
+# Dados brutos e arquivos pesados
+# ========================================
+data/raw/*.csv
+data/raw/*.parquet
+data/precos/*.csv
+data/precos/*.parquet
+models/*.h5
+models/*.pt
+models/*.pkl
+checkpoints/
+
+# ========================================
+# Arquivos locais e credenciais
+# ========================================
+.env
+.env.local
+*.key
+*.pem
+config.local.yaml
+secrets/
+
+# ========================================
+# Jupyter
+# ========================================
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ========================================
+# IDE e sistema
+# ========================================
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ========================================
+# Logs e saídas temporárias
+# ========================================
+logs/
+*.log
+outputs/*.png
+outputs/*.jpg
+results/temp/
+
+# ========================================
+# Documentos pessoais (NÃO subir TCC/Artigo)
+# ========================================
+*.docx
+*.pdf
+tcc/
+artigo_01/
+artigo_02/

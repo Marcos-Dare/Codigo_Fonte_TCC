@@ -1,0 +1,34 @@
+[
+    {
+        "text": "A Petrobras reportou um lucro líquido recorde no segundo trimestre, impulsionado pela alta do petróleo e corte de custos.",
+        "label": "POSITIVO"
+    },
+    {
+        "text": "As ações da Vale despencaram após a empresa anunciar queda na produção de minério de ferro e guidance fraco para o próximo ano.",
+        "label": "NEGATIVO"
+    },
+    {
+        "text": "O Banco Central manteve a taxa Selic em 10,50% ao ano, conforme esperado pelo mercado, mas sinalizou cautela com a inflação.",
+        "label": "NEUTRO"
+    },
+    {
+        "text": "A companhia aprovou a distribuição de dividendos extraordinários acima do esperado, o que deve atrair investidores.",
+        "label": "POSITIVO"
+    },
+    {
+        "text": "A empresa foi multada pela CVM por irregularidades na divulgação de fatos relevantes e o CEO renunciou ao cargo.",
+        "label": "NEGATIVO"
+    },
+    {
+        "text": "O Ibovespa operava em alta nesta manhã, acompanhando os mercados internacionais, com volume financeiro dentro da média.",
+        "label": "NEUTRO"
+    },
+    {
+        "text": "A margem Ebitda da empresa caiu 3 pontos percentuais devido ao aumento das despesas operacionais e endividamento elevado.",
+        "label": "NEGATIVO"
+    },
+    {
+        "text": "A fusão entre as duas maiores empresas do setor de varejo deve criar sinergias significativas e aumentar a participação de mercado.",
+        "label": "POSITIVO"
+    }
+]
